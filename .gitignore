@@ -1,0 +1,16 @@
+.build/
+dist/
+**/bin/
+**/obj/
+.vs/
+*.user
+*.zpv
+*.csv
+*.log
+attempts.json
+instance.lock
+vault.pending
+.env*
+*.pfx
+*.key
+source-export.json
